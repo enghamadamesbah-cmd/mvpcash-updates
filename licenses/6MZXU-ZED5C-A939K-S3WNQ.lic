@@ -1,0 +1,15 @@
+{
+ "product": "MVP CASH",
+ "data": {
+  "v": 1,
+  "id": "L-20261216-5B40E1",
+  "customer": "حمادة مصباح",
+  "phone": "01001304994",
+  "machine": "6MZXU-ZED5C-A939K-S3WNQ",
+  "tier": "pro",
+  "max_users": 0,
+  "issued": "2026-12-16T20:18:03.089Z",
+  "expires": "2027-12-25"
+ },
+ "sig": "zMzDexPORpQRwDokHW/btuq1Rsb4nmQ6qM+bq4z6VZFOqlB9FVnl2KD7ElZ+zgfs3snKTGJKrYKfYDZgb7WZAg=="
+}
